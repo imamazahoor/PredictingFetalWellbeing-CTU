@@ -1,11 +1,11 @@
 # Predicting Fetal Wellbeing (CTU-CHB)
 
-Machine learning on intrapartum CTG recordings to detect fetal hypoxia (cord pH < 7.20), using the public
+Machine learning on intrapartum CTG recordings to detect fetal hypoxia (cord pH < 7.20), using
 [CTU-CHB Intrapartum Cardiotocography Database](https://physionet.org/content/ctu-uhb-ctgdb/1.0.0/) (552 recordings of fetal heart rate and uterine contractions, 4 Hz, up to 90 minutes before delivery).
 
 ## Notebooks
 
-Run them in order. Each one is self-contained, except that notebooks 5–7 read `features_last30.csv`, which notebook 4 creates.
+Each one is self-contained, except that notebooks 5–7 read `features_last30.csv`, which notebook 4 creates.
 
 | Notebook | What it does |
 |---|---|
@@ -31,8 +31,6 @@ pip install numpy==2.0.2 pandas==2.3.3 scipy==1.13.1 scikit-learn==1.6.1 matplot
 ```
 
 The dataset must be in the folder `ctu-chb-intrapartum-cardiotocography-database-1.0.0/` next to the notebooks.
-
-Note: in conda environments where `numpy`/`scipy` were installed with pip but `scikit-learn` with conda, the kernel can crash when fitting the logistic regression in notebook 4. Use a clean environment if that happens.
 
 ## Main results
 

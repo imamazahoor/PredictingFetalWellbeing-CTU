@@ -1,5 +1,5 @@
 """
-Small helper functions to load the CTU-CHB dataset.
+Helper functions to load the CTU-CHB dataset.
 
 Each record has two files:
   - XXXX.hea : a text "header" file. The lines starting with '#' hold the
